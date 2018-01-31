@@ -1,1 +1,0 @@
-![Admin](../wiki/admin.png)
