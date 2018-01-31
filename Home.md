@@ -1,1 +1,1 @@
-![Admin](dotnet-wk3-code-review-portfolio/Portfolio/wwwroot/wiki/admin.png)
+![Admin](Portfolio/wwwroot/wiki/admin.png)
