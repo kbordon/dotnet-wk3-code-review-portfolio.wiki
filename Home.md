@@ -1,1 +1,1 @@
-![Admin](../Portfolio/wwwroot/wiki/admin.png)
+![Admin](../wiki/admin.png)
